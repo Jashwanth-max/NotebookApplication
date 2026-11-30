@@ -12,7 +12,19 @@
     <hr>
     <h2>Create New Note</h2>
     <p>write your thoughts,ideas and important information.</p>
-    <button>Create Note</button>
+    <hr>
+    <form action=""AddNoteServelet" method="post">
+        <labe>Note Title:</labe>
+        <input type=""text name=""title" placeholder="Enter note title">
+        <br><br>
+        <label>Note Description:</label>
+        <br>
+        <textarea name=""description" placeholder="Write your note here.." rows="5" cols="40"></textarea>
+        <br><br>
+        <button type=""submit">Save Note</button>
+        <button type="reset">Clear</button>
+    </form>
+    
     <hr>
     <h2>Your Saved Notes</h2>
     <p>your saved notes will appear here.</p>
