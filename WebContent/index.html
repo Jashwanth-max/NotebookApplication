@@ -7,10 +7,14 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
     <h1>My Notebook</h1>
     <p>welcome to your personal notebook application</p>
+    </header>
     <hr>
+    <main>
     <h2>Create New Note</h2>
+    <section id="create-note">
     <p>write your thoughts,ideas and important information.</p>
     <hr>
     <form action="AddNoteServlet" method="post">
@@ -26,12 +30,40 @@
         <button type="submit">Save Note</button>
         <button type="reset">Clear</button>
     </form>
-    
+    </section>
     <hr>
+    <section id="saved-notes">
     <h2>Your Saved Notes</h2>
     <p>your saved notes will appear here.</p>
+    <table border="1">
+        <caption>Saved Notes</caption>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Note Title</th>
+            <th>Description</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+                            <td>1</td>
+            <td>Java Basics</td>
+            <td>Learning Java OOP concepts</td>
+            <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </td>
+
+            </tr>
+        </tbody>
+    </table>
     <button>View All Notes</button>
+    </section>
+    </main>
+    <footer>
     <hr>
     <p>My Notebook Application -2026</p>
+    </footer>
 </body>
 </html>
