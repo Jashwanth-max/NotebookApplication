@@ -13,15 +13,17 @@
     <h2>Create New Note</h2>
     <p>write your thoughts,ideas and important information.</p>
     <hr>
-    <form action=""AddNoteServelet" method="post">
-        <labe>Note Title:</labe>
-        <input type=""text name=""title" placeholder="Enter note title">
+    <form action="AddNoteServlet" method="post">
+        <label>Note Title:</label>
+        <input type="text" name="title" placeholder="Enter note title" required>
         <br><br>
         <label>Note Description:</label>
         <br>
-        <textarea name=""description" placeholder="Write your note here.." rows="5" cols="40"></textarea>
+        <textarea name="description" placeholder="Write your note here.." rows="5" cols="40"
+        minlength="5"
+        maxlength="200" required></textarea>
         <br><br>
-        <button type=""submit">Save Note</button>
+        <button type="submit">Save Note</button>
         <button type="reset">Clear</button>
     </form>
     
