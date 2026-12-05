@@ -48,3 +48,17 @@ header,section,footer{
 button{
     display:inline-block;
 }
+.notebook-title{
+    position:relative;
+    display:inline-block;
+}
+.badge{
+    position:absolute;
+    top:0;
+    right:-20px;
+    background-color:red;
+    color:white;
+    font-size:12px;
+    padding:4px 7px;
+    border-radius:50%;
+}
