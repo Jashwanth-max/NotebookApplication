@@ -1,72 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>My Notebook</title>
+
     <link rel="stylesheet" href="css/style.css">
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <header>
-    <h1 class="notebook-title">My Notebook
-        <span class="badge">7</span>
-    </h1>
-    <p>welcome to your personal notebook application</p>
-    </header>
-    <hr>
-    <main>
-    <h2>Create New Note</h2>
-    <section id="create-note">
-    <p>write your thoughts,ideas and important information.</p>
-    <hr>
-    <form action="AddNoteServlet" method="post">
-        <label>Note Title:</label>
-        <input type="text" name="title" placeholder="Enter note title" required>
-        <br><br>
-        <label>Note Description:</label>
-        <br>
-        <textarea name="description" placeholder="Write your note here.." rows="5" cols="40"
-        minlength="5"
-        maxlength="200" required></textarea>
-        <br><br>
-        <button type="submit">Save Note</button>
-        <button type="reset">Clear</button>
-    </form>
-    </section>
-    <hr>
-    <section id="saved-notes">
-    <h2>Your Saved Notes</h2>
-    <p>your saved notes will appear here.</p>
-    <table border="1">
-        <caption>Saved Notes</caption>
-        <thead>
-        <tr>
-            <th>ID</th>
-            <th>Note Title</th>
-            <th>Description</th>
-            <th>Actions</th>
-        </tr>
-        </thead>
-        <tbody>
-            <tr>
-                            <td>1</td>
-            <td>Java Basics</td>
-            <td>Learning Java OOP concepts</td>
-            <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-            </td>
 
-            </tr>
-        </tbody>
-    </table>
-    <button>View All Notes</button>
-    </section>
-    </main>
-    <footer>
+<body>
+
+    <!-- Header Section -->
+    <header>
+
+        <h1 class="notebook-title">
+            My Notebook
+            <span class="badge">7</span>
+        </h1>
+
+        <p>welcome to your personal notebook application</p>
+
+    </header>
+
     <hr>
-    <p>My Notebook Application -2026</p>
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Create Note Section -->
+        <section id="create-note">
+
+            <h2>Create New Note</h2>
+
+            <p>write your thoughts,ideas and important information.</p>
+
+            <hr>
+
+            <form action="AddNoteServlet" method="post">
+
+                <label>Note Title:</label>
+
+                <input type="text" name="title"
+                    placeholder="Enter note title" required>
+
+                <br><br>
+
+                <label>Note Description:</label>
+
+                <br>
+
+                <textarea name="description"
+                    placeholder="Write your note here.."
+                    rows="5"
+                    cols="40"
+                    minlength="5"
+                    maxlength="200"
+                    required></textarea>
+
+                <br><br>
+
+                <button type="submit">Save Note</button>
+
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Saved Notes Section -->
+        <section id="saved-notes">
+
+            <h2>Your Saved Notes</h2>
+
+            <p>your saved notes will appear here.</p>
+
+            <table border="1">
+
+                <caption>Saved Notes</caption>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Note Title</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Java Basics</td>
+                        <td>Learning Java OOP concepts</td>
+
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <button type="button">View All Notes</button>
+
+        </section>
+        
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+
+        <hr>
+
+        <p>My Notebook Application - 2026</p>
+
     </footer>
+
 </body>
+
 </html>
