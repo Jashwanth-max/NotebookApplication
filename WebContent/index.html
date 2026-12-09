@@ -35,17 +35,17 @@
         <!-- Create Note Section -->
         <section id="create-note">
 
-            <h2>Create New Note</h2>
+            <h2 id="head">Create New Note</h2>
 
             <p>write your thoughts,ideas and important information.</p>
 
             <hr>
 
-            <form action="AddNoteServlet" method="post">
+            <form action="AddNoteServlet" method="post" id="form" novalidate>
 
                 <label>Note Title:</label>
 
-                <input type="text" name="title"
+                <input type="text" name="title" id="note-title"
                     placeholder="Enter note title" required>
 
                 <br><br>
@@ -54,7 +54,7 @@
 
                 <br>
 
-                <textarea name="description"
+                <textarea name="description" id="note-description"
                     placeholder="Write your note here.."
                     rows="5"
                     cols="40"
@@ -63,8 +63,8 @@
                     required></textarea>
 
                 <br><br>
-
-                <button type="submit">Save Note</button>
+                <p id="error-message" style.color="red"></p>
+                <button type="submit" id="save">Save Note</button>
 
                 <button type="reset">Clear</button>
 
